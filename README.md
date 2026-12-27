@@ -1,25 +1,53 @@
-# Tziortz Portfolio
+# Tziortz | Software Engineering Portfolio
 
-A responsive, static portfolio website.
+**Software Engineer | Backend & Distributed Systems**
 
-## Preview locally
-Open `index.html` in a browser. For the best experience, use a small local server:
+A personal portfolio showcasing backend engineering, database systems, and software projects focused on reliability, data consistency, and scalable system design.
 
-```bash
-python3 -m http.server 8000
-```
+🌐 **Live Portfolio:** [https://tziortz.github.io/](https://tziortz.github.io/)  
+💻 **GitHub:** [https://github.com/Tziortz](https://github.com/Tziortz)
 
-Then visit http://localhost:8000.
+---
 
-## Publish with GitHub Pages
-1. Create a **public** repository named `Tziortz.github.io` under your GitHub account.
-2. Upload the contents of this folder (so `index.html` is at the repository root).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. After GitHub Pages finishes deploying, the site should be available at `https://tziortz.github.io`.
+## About
 
-## Personalize before publishing
-- Confirm the bio and project descriptions.
-- Add your preferred display name if you want something other than “Tziortz”.
-- Add LinkedIn and a professional email address if you want them shown.
-- Add a CV PDF only when you are ready for it to be public.
+I'm a software engineer interested in building reliable backend systems and solving engineering challenges involving data processing, database architecture, and distributed systems.
+
+My projects emphasize practical software engineering principles, including transaction management, data consistency, fault tolerance, and maintainable system design.
+
+## Featured Projects
+
+### Outbox Reconciliation Engine
+A backend engineering project exploring reliable event processing, reconciliation workflows, and data consistency.
+
+[View Repository](https://github.com/Tziortz/outbox-reconciliation-engine)
+
+### Catalog Pricing & Search Engine
+A backend and data-engineering project focused on catalog management, pricing workflows, and search capabilities.
+
+### Oracle–PostgreSQL Migration Lab
+A database engineering project exploring relational database migration, data integrity, and interoperability.
+
+### TaskForge
+A distributed task queue built around PostgreSQL, exploring atomic job claiming, worker leases, idempotency, and reliable background processing.
+
+**Status:** In Development.
+
+[View Repository](https://github.com/Tziortz/taskforge)
+
+---
+
+## Technical Skills
+
+- **Programming:** Python, SQL
+- **Databases:** PostgreSQL, Oracle
+- **Infrastructure:** Docker, Redis
+- **Engineering Focus:** Backend Development, Database Design, Distributed Systems, Data Processing
+
+## Engineering Interests
+
+- Distributed systems and concurrency
+- Backend architecture and API design
+- Database transactions and consistency
+- Fault tolerance and reliability
+- Performance and scalability
