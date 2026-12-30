@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="Tziortz — Software Engineer focused on backend systems, data workflows and distributed systems.">
+  <title>Tziortz — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Tziortz home"><span class="brand-mark">T</span><span>TZIORTZ<span class="brand-dot">.</span></span></a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#work">Selected work</a><a href="#stack">Toolkit</a>
+      </div>
+      <a class="nav-cta" href="https://github.com/Tziortz" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER <span class="eyebrow-line"></span> BACKEND &amp; DISTRIBUTED SYSTEMS</div>
+        <h1>Building reliable<br><span class="muted-word">systems</span> for the<br><span class="accent-word">real world.</span></h1>
+        <p class="hero-lede">I’m a software engineer interested in backend architecture, data-intensive applications, and the engineering details that make systems dependable.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="button button-quiet" href="https://github.com/Tziortz" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-aside reveal">
+        <div class="orbit-card">
+          <div class="orbit-top"><span>ENGINEERING FOCUS</span><span class="orbit-index">01 / 03</span></div>
+          <div class="orbit-graphic" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <div class="orbit-core"><span>τ</span></div>
+            <i class="node node-a"></i><i class="node node-b"></i><i class="node node-c"></i>
+          </div>
+          <div class="orbit-caption"><span>From data consistency</span><span>to dependable services.</span></div>
+          <div class="orbit-bottom"><span>PYTHON · SQL · SYSTEMS</span><span>GREECE</span></div>
+        </div>
+      </div>
+      <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — INTRODUCTION</span></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-kicker"><span>01</span> / ABOUT</div>
+      <div class="about-grid">
+        <h2>Engineering with<br><em>clarity &amp; purpose.</em></h2>
+        <div class="about-copy">
+          <p class="large-copy">I enjoy turning complex requirements into clear, maintainable software.</p>
+          <p>My current work explores backend services, data synchronization, database behavior, and consistency across systems. I value practical design, reproducible environments, and making technical decisions that are easy to reason about.</p>
+          <a class="text-link" href="https://github.com/Tziortz" target="_blank" rel="noreferrer">More on GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker"><span>02</span> / SELECTED WORK</div><h2>Projects in focus<span class="accent-word">.</span></h2></div>
+          <p>A selection of hands-on engineering projects.<br>Explore the code and implementation details.</p>
+        </div>
+        <article class="project-card project-featured">
+          <div class="project-number">01 <span>FEATURED PROJECT</span></div>
+          <div class="project-main">
+            <div><h3>Outbox Reconciliation Engine</h3><p>A Python backend project organized around an outbox/reconciliation engine, with supporting schema, SQL invariants, documentation, and a Docker-based environment.</p></div>
+            <a class="round-link" href="https://github.com/Tziortz/outbox-reconciliation-engine" target="_blank" rel="noreferrer" aria-label="Open Outbox Reconciliation Engine repository">↗</a>
+          </div>
+          <div class="tags"><span>Python</span><span>SQL</span><span>Docker</span><span>Backend systems</span></div>
+          <div class="project-bottom"><span>BACKEND ENGINEERING</span><a href="https://github.com/Tziortz/outbox-reconciliation-engine" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></div>
+        </article>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">02 <span>DATA &amp; SEARCH</span></div>
+            <h3>Catalog Pricing &amp; Search Engine</h3>
+            <p>Dockerized PostgreSQL and Typesense pipeline with idempotent batch pricing sync, audit history, text/phonetic normalization, and scoped fuzzy search.</p>
+            <div class="tags"><span>Python</span><span>PostgreSQL</span><span>Typesense</span><span>Docker</span></div>
+            <div class="project-bottom"><span>DATA PIPELINES</span><a href="https://github.com/Tziortz/catalog-pricing-search-engine" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03 <span>DATABASE ENGINEERING</span></div>
+            <h3>Oracle–PostgreSQL Migration Lab</h3>
+            <p>Reproducible dual-database lab with deterministic data generation, row-count and SHA-256 parity checks, and SQL query-tuning scenarios.</p>
+            <div class="tags"><span>Oracle</span><span>PostgreSQL</span><span>SQL</span><span>Python</span></div>
+            <div class="project-bottom"><span>DATABASES &amp; PERFORMANCE</span><a href="https://github.com/Tziortz/db-migration-tuning" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></div>
+          </article>
+        </div>
+        <article class="project-card project-featured" style="margin:18px 0 0">
+          <div class="project-number">04 <span>DISTRIBUTED SYSTEMS · IN PROGRESS</span></div>
+          <div class="project-main">
+            <div><h3>TaskForge</h3><p>A PostgreSQL-backed distributed task queue in Python, exploring reliable background job processing: atomic job claiming with FOR UPDATE SKIP LOCKED, worker lease ownership with lease tokens and generation numbers, idempotency keys, and a Docker Compose environment. Work in progress.</p></div>
+            <a class="round-link" href="https://github.com/Tziortz/taskforge" target="_blank" rel="noreferrer" aria-label="Open TaskForge repository">↗</a>
+          </div>
+          <div class="tags"><span>Python</span><span>PostgreSQL</span><span>SQL</span><span>Docker</span></div>
+          <div class="project-bottom"><span>BACKEND ENGINEERING · WORK IN PROGRESS</span><a href="https://github.com/Tziortz/taskforge" target="_blank" rel="noreferrer">VIEW REPOSITORY ↗</a></div>
+        </article>
+        <div class="more-work"><span>More experiments and repositories</span><a class="text-link" href="https://github.com/Tziortz?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section container" id="stack">
+      <div class="section-kicker"><span>03</span> / TOOLKIT</div>
+      <div class="stack-layout">
+        <h2>Tools I use to<br><em>solve problems.</em></h2>
+        <div class="stack-content">
+          <p>Technologies reflected in the projects published on my GitHub.</p>
+          <div class="stack-list">
+            <div><span>01</span><strong>Languages</strong><p>Python · SQL</p></div>
+            <div><span>02</span><strong>Databases &amp; search</strong><p>PostgreSQL · Oracle · Typesense</p></div>
+            <div><span>03</span><strong>Infrastructure</strong><p>Docker · Docker Compose</p></div>
+            <div><span>04</span><strong>Engineering themes</strong><p>Data consistency · Reconciliation · Migrations · Query tuning · Job queues</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-inner">
+        <div class="section-kicker"><span>04</span> / CONTACT</div>
+        <h2>Let’s build something<br><em>that matters.</em></h2>
+        <p>Interested in backend engineering, data systems, or solving challenging technical problems?</p>
+        <a class="button button-primary" href="https://github.com/Tziortz" target="_blank" rel="noreferrer">Connect on GitHub <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#top"><span class="brand-mark">T</span><span>TZIORTZ<span class="brand-dot">.</span></span></a><span>Designed &amp; built with care.</span><a href="#top">BACK TO TOP ↑</a><span>© <span id="year"></span> Tziortz</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
